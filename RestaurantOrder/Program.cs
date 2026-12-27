@@ -1,8 +1,8 @@
 ﻿namespace RestaurantOrder
 {
-    enum Menue_Items : byte
+    enum Menu_Items : byte
     {
-        Pizaa = 120,
+        Pizza = 120,
         Burger = 150,
         Juice = 40,
         Salad = 30,
@@ -11,7 +11,7 @@
     
     internal class Program
     {
-        public static void Order(double tax, double service, params Menue_Items[] items)
+        public static void Order(double tax, double service, params Menu_Items[] items)
         {
             while (tax < 0 || service < 0)
             {
@@ -54,7 +54,7 @@
         
         static void Main(string[] args)
         {
-            Order(10,5, Menue_Items.Pizaa, Menue_Items.Juice, Menue_Items.Salad);
+            Order(10,5, Menu_Items.Pizza, Menu_Items.Juice, Menu_Items.Salad);
         }
     }
 }

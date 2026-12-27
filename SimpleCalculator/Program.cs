@@ -8,7 +8,7 @@
             double num2 = 0;
             char operation = ' ';
 
-            Console.WriteLine("Frist Number:");
+            Console.WriteLine("First Number:");
             while (!double.TryParse(Console.ReadLine(), out num1))
             {
                 Console.WriteLine("Invalid Value.. Enter an Integer Num");
